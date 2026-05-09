@@ -8,7 +8,6 @@ import pandas as pd
 
 st.set_page_config(
     page_title="Car Price Predictor",
-    page_icon="🚘",
     layout="centered"
 )
 
