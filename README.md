@@ -1,4 +1,4 @@
-# 🚘 Car Price Prediction using Machine Learning
+#  Car Price Prediction using Machine Learning
 
 A Machine Learning project that predicts the selling price of used cars based on different car-related features such as present price, fuel type, transmission type, kilometers driven, owner count, and car age.
 
@@ -22,7 +22,7 @@ The model is trained on historical car data and predicts the estimated resale va
 
 ---
 
-# ✨ Features
+#  Features
 
 - Clean and interactive UI
 - Real-time car price prediction
@@ -34,7 +34,7 @@ The model is trained on historical car data and predicts the estimated resale va
 
 ---
 
-# 🛠 Technologies Used
+#  Technologies Used
 
 ## Programming Language
 - Python
@@ -65,7 +65,7 @@ Car-Price-Prediction/
 
 ---
 
-# 📊 Dataset Features
+# Dataset Features
 
 | Feature | Description |
 |---|---|
@@ -79,7 +79,7 @@ Car-Price-Prediction/
 
 ---
 
-# 🤖 Machine Learning Model
+#  Machine Learning Model
 
 ## Model Used
 - Random Forest Regressor
@@ -88,7 +88,7 @@ The Random Forest model was used because it provides better prediction accuracy 
 
 ---
 
-# 📈 Model Workflow
+#  Model Workflow
 
 1. Load Dataset
 2. Data Cleaning
@@ -102,7 +102,7 @@ The Random Forest model was used because it provides better prediction accuracy 
 
 ---
 
-# 📉 Evaluation Metrics
+# Evaluation Metrics
 
 The model was evaluated using:
 
@@ -112,17 +112,17 @@ The model was evaluated using:
 
 ---
 
-# 🚀 How to Run the Project
+# How to Run the Project
 
-## 1️⃣ Clone Repository
+## 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/Car-Price-Prediction.git
+git clone https://github.com/Nitish-kumar9570/Car-Price-Prediction.git
 ```
 
 ---
 
-## 2️⃣ Open Project Folder
+## 2. Open Project Folder
 
 ```bash
 cd Car-Price-Prediction
@@ -130,7 +130,7 @@ cd Car-Price-Prediction
 
 ---
 
-## 3️⃣ Install Required Libraries
+## 3. Install Required Libraries
 
 ```bash
 pip install -r requirements.txt
@@ -138,7 +138,7 @@ pip install -r requirements.txt
 
 ---
 
-## 4️⃣ Run Jupyter Notebook
+## 4. Run Jupyter Notebook
 
 ```bash
 jupyter notebook
@@ -158,7 +158,7 @@ car_price_model.pkl
 
 ---
 
-## 5️⃣ Run Streamlit App
+## 5. Run Streamlit App
 
 ```bash
 streamlit run app.py
@@ -166,7 +166,7 @@ streamlit run app.py
 
 ---
 
-# 💻 Streamlit Web Application
+#  Streamlit Web Application
 
 The Streamlit application allows users to:
 
@@ -179,7 +179,7 @@ The UI is designed with a modern and professional layout for better user experie
 
 ---
 
-# 🌍 Real-World Applications
+# Real-World Applications
 
 This type of system can be used in:
 
@@ -191,7 +191,7 @@ This type of system can be used in:
 
 ---
 
-# 🔮 Future Improvements
+# Future Improvements
 
 - Hyperparameter tuning
 - More advanced ML models
@@ -202,15 +202,15 @@ This type of system can be used in:
 
 ---
 
-# 👨‍💻 Author
+#  Author / Developed by 
 
-## Nitish Kumar
+## Nitish Kumar  
 
 BCA Student | Machine Learning Enthusiast | Data Science Learner
 
 ---
 
-# ⭐ Conclusion
+# Conclusion
 
 This project helped in understanding:
 
@@ -220,9 +220,3 @@ This project helped in understanding:
 - Model deployment
 - Streamlit application development
 
-It is a beginner-to-intermediate level Machine Learning project suitable for:
-
-- College Projects
-- Resume Building
-- GitHub Portfolio
-- Internship Applications
